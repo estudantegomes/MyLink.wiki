@@ -1,5 +1,3 @@
-# Descrição do Projeto
-
 ## Vídeo de Apresentação
 
 *//link*
