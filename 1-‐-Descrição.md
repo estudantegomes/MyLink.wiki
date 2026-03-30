@@ -1,6 +1,6 @@
 ## Vídeo de Apresentação
 
-*//link*
+*[Entrega 1: Tema, descrição e requisitos técnicos](https://youtu.be/NS-hec7mzb4)*
 
 ---
 
