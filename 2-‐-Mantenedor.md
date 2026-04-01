@@ -8,5 +8,5 @@ Mantenedor e criador do projeto **MyLink+**.
 Aluno de Sistemas para Internet - UTFPR.
 
 <a href="https://github.com/estudantegomes" class="btn btn-primary">
-    GitHub
+    <img src="https://camo.githubusercontent.com/4dea170242f0660ce0accf74c1be717ba6d55f5cac4b41710b07ea9b6d4282f6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769744875622d3030303030303f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465" alt="GitHub" data-canonical-src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white">
 </a>
