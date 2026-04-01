@@ -41,11 +41,10 @@ O sistema permitirá acesso rápido e estruturado aos links salvos, além de fac
 
 ## Requisitos Técnicos
 
-O desenvolvimento do **MyLink+** será realizado utilizando as seguintes tecnologias:
- 
+O desenvolvimento do **MyLink+** será realizado com as seguintes tecnologias:
 
-- Banco de dados não relacional (Cassandra)  
-- Banco de dados relacional (PostgreSQL)  
-- Bootstrap  
-- Docker  
-- PHP 
+- Cassandra (NoSQL): utilizado para o armazenamento de URLs, garantindo alta disponibilidade e escalabilidade;
+- PostgreSQL (relacional): responsável pelo armazenamento dos dados dos usuários;
+- Bootstrap: utilizado na construção da interface e padronização visual da aplicação;
+- Docker: empregado na containerização e gerenciamento dos serviços da aplicação;
+- PHP: linguagem principal de desenvolvimento, conforme definido pela ementa da disciplina.
