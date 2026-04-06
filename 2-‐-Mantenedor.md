@@ -13,3 +13,7 @@ Atualmente, estudante de Sistemas para Internet pela UTFPR.
 <a href="https://www.linkedin.com/in/nickolasgomes/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 
 </div>
+
+## Navegação
+
+← [1 ‐ Descrição](https://github.com/estudantegomes/MyLink/wiki/1-%E2%80%90-Descri%C3%A7%C3%A3o) &nbsp;&nbsp;|&nbsp;&nbsp; [Home](https://github.com/estudantegomes/MyLink/wiki)
