@@ -2,8 +2,6 @@
 
 //link
 
-## Diagramas de Atividade
-
 ## Visão Geral
 
 Esta página apresenta os diagramas de atividade do **MyLink+**, modelando os principais fluxos do sistema com notação UML. Cada diagrama é dividido em três raias (_swim lanes_) que representam os atores e camadas envolvidos:
@@ -16,9 +14,10 @@ Esta página apresenta os diagramas de atividade do **MyLink+**, modelando os pr
 
 > Os diagramas foram construídos com base nos requisitos funcionais do sistema e refletem o uso das duas bases de dados adotadas: **PostgreSQL** (dados de usuários) e **Cassandra** (URLs e QR codes).
 
----
+--- 
+## Diagramas de Atividade
 
-## DA01 — Cadastro de Usuário
+### DA01 — Cadastro de Usuário
 
 Representa o fluxo de criação de conta por um novo usuário, desde o acesso ao formulário até a confirmação do cadastro. O banco **PostgreSQL** é responsável por verificar duplicidade e persistir os dados.
 
@@ -45,7 +44,7 @@ Banco:         PostgreSQL
 
 ---
 
-## DA02 — Registro de URL
+### DA02 — Registro de URL
 
 Representa o fluxo de salvamento de uma nova URL pelo usuário autenticado. O banco **Cassandra** é utilizado para verificar duplicidade e persistir a URL com os metadados associados.
 
@@ -73,7 +72,7 @@ Banco:         Cassandra
 
 ---
 
-## DA03 — Geração de URL Curta
+### DA03 — Geração de URL Curta
 
 Representa o fluxo de encurtamento de uma URL previamente registrada. O sistema verifica se já existe uma URL curta associada; caso contrário, gera um identificador único e o converte para shortcode em Base62. O banco **Cassandra** persiste o resultado.
 
@@ -98,7 +97,7 @@ Banco:         Cassandra
 
 ---
 
-## DA04 — Geração de QR Code
+### DA04 — Geração de QR Code
 
 Representa o fluxo de criação de um QR code a partir de uma URL registrada. O sistema aciona a biblioteca de geração e persiste os dados no banco **Cassandra**, exibindo o código ao usuário ao final.
 
