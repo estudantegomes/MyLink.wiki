@@ -8,7 +8,7 @@ Esta página apresenta os diagramas de atividade do **MyLink+**, modelando os pr
 
 | Raia | Responsabilidade |
 |---|---|
-| **Sistema** | Lógica de apresentação e validação |
+| **Sistema** | Lógica e validação |
 | **Usuário** | Ações realizadas pelo usuário na interface |
 | **Banco de Dados** | Operações de persistência e consulta |
 
