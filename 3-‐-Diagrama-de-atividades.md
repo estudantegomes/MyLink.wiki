@@ -99,10 +99,10 @@ Banco:         Cassandra
 
 ### DA04 — Geração de QR Code
 
-Representa o fluxo de criação de um QR code a partir de uma URL registrada. O sistema aciona a biblioteca de geração e persiste os dados no banco **Cassandra**, exibindo o código ao usuário ao final.
+Representa o fluxo de criação de um QR code a partir de uma URL registrada. O sistema aciona a biblioteca de geração e exibe o código ao usuário ao final.
 
 Pré-condição:  usuário autenticado; URL já registrada no sistema  
-Pós-condição:  QR code gerado, persistido e exibido ao usuário  
+Pós-condição:  QR code gerado e exibido ao usuário  
 Banco:         Cassandra
 
 
@@ -111,14 +111,14 @@ Banco:         Cassandra
 1. Usuário acessa a lista de URLs registradas e seleciona uma para geração de QR code
 2. Sistema aciona a biblioteca de geração de QR code
 3. Biblioteca gera o QR code
-4. Sistema persiste os dados do QR code no banco
-5. Sistema confirma a geração e exibe o QR code ao usuário
+4. Sistema confirma a geração e exibe o QR code ao usuário
 
 > Este fluxo não possui desvios condicionais — a geração é sempre executada ao ser acionada, desde que a URL de origem seja válida e o usuário esteja autenticado.
 
-![Diagrama de Atividade — Geração de QR Code](https://github.com/user-attachments/assets/8bb6544f-e59e-4e59-b5ee-18c26e3c7eb7)
+![Diagrama de Atividade — Geração de QR Code](https://github.com/user-attachments/assets/2fa21f84-f116-4062-b11f-ee5191202ec9)
 
 ---
+
 
 ## Navegação
 
