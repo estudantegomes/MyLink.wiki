@@ -115,7 +115,8 @@ Banco:         Cassandra
 
 > Este fluxo não possui desvios condicionais — a geração é sempre executada ao ser acionada, desde que a URL de origem seja válida e o usuário esteja autenticado.
 
-![Diagrama de Atividade — Geração de QR Code](https://github.com/user-attachments/assets/2fa21f84-f116-4062-b11f-ee5191202ec9)
+![Diagrama de Atividade — Geração de QR Code](https://github.com/user-attachments/assets/c23c0aa8-59ef-4a84-abb0-df766528666a)
+
 
 ---
 
