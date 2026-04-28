@@ -1,7 +1,3 @@
-## Vídeo de Apresentação
-
-//link
-
 ## Visão Geral
 
 Esta página apresenta os diagramas de atividade do **MyLink+**, modelando os principais fluxos do sistema com notação UML. Cada diagrama é dividido em três raias (_swim lanes_) que representam os atores e camadas envolvidos:
