@@ -31,7 +31,7 @@ O Cassandra foi projetado exatamente para esse cenário: **escrita massiva, leit
 
 **Tabelas:** `links_by_user`, `links_by_shortcode`, `click_events`, `click_stats_by_day`
 
-<img width="701" height="500" alt="A4 - 2(2)" src="https://github.com/user-attachments/assets/5ea36eb3-aac1-4170-a5ee-2ba9c186f009" />
+<img width="701" height="500" alt="A4 - 2(3)" src="https://github.com/user-attachments/assets/8d14aeb7-56b4-48ad-b09b-8c89d5117c39" />
 
 
 ## Comunicação entre os bancos
