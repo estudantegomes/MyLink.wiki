@@ -6,4 +6,5 @@
 
 1. [Descrição](https://github.com/estudantegomes/MyLink-/wiki/1-%E2%80%90-Descri%C3%A7%C3%A3o)  
 2. [Mantenedor](https://github.com/estudantegomes/MyLink-/wiki/2-%E2%80%90-Mantenedor)  
-3. [Diagrama de Atividades](https://github.com/estudantegomes/MyLink/wiki/3-%E2%80%90-Diagrama-de-atividades)  
+3. [Diagrama de Atividades](https://github.com/estudantegomes/MyLink/wiki/3-%E2%80%90-Diagrama-de-atividades)
+4. [Banco de Dados](https://github.com/estudantegomes/MyLink/wiki/4-%E2%80%90-Banco-de-Dados)
