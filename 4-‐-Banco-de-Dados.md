@@ -19,7 +19,8 @@ Esses dados têm características que se encaixam naturalmente no modelo relacio
 
 **Tabelas:** `users`, `user_sessions`, `folders`, `tags`
 
-<img width="701" height="500" alt="A4 - 1(1)" src="https://github.com/user-attachments/assets/b5688f66-76df-45be-b166-7ef6d2a3c255" />
+<img width="1052" height="750" alt="A4 - 1" src="https://github.com/user-attachments/assets/2411b302-1abf-497e-b3b4-e35fbf699f3d" />
+
 
 ## Cassandra — dados de alta escala e escrita intensiva
 
@@ -31,7 +32,7 @@ O Cassandra foi projetado exatamente para esse cenário: **escrita massiva, leit
 
 **Tabelas:** `links_by_user`, `links_by_shortcode`, `click_events`, `click_stats_by_day`
 
-<img width="701" height="500" alt="A4 - 2(5)" src="https://github.com/user-attachments/assets/a50dfe48-8106-43ba-9afa-0f9c5bb4c61a" />
+<img width="1052" height="750" alt="A4 - 2" src="https://github.com/user-attachments/assets/e364fcba-f315-44a4-a704-eec8d1615526" />
 
 
 ## Comunicação entre os bancos
