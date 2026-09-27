@@ -1,4 +1,4 @@
-## Visão Geral
+![alt](url)## Visão Geral
 
 Esta página apresenta os diagramas de atividade do **MyLink+**, modelando os principais fluxos do sistema com notação UML. Cada diagrama é dividido em três raias (_swim lanes_) que representam os atores e camadas envolvidos:
 
@@ -36,7 +36,7 @@ Banco:         PostgreSQL
 - **FA01 — Dados inválidos:** se os dados não passarem na validação, o sistema exibe mensagem de erro e retorna ao formulário
 - **FA02 — Usuário já cadastrado:** se o banco retornar que o e-mail já está registrado, o sistema exibe mensagem de erro e retorna ao formulário
 
-![Diagrama de Atividade — Cadastro de Usuário](https://github.com/user-attachments/assets/02dde223-171e-47fc-ac8a-f02b3e70be47)
+![Diagrama de Atividade — Cadastro de Usuário]<img width="1615" height="967" alt="image" src="https://github.com/user-attachments/assets/f9995ac1-d8ec-4e25-b622-65656802d029" />
 
 ---
 
