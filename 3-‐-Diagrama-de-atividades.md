@@ -36,7 +36,7 @@ Banco:         PostgreSQL
 - **FA01 — Dados inválidos:** se os dados não passarem na validação, o sistema exibe mensagem de erro e retorna ao formulário
 - **FA02 — Usuário já cadastrado:** se o banco retornar que o e-mail já está registrado, o sistema exibe mensagem de erro e retorna ao formulário
 
-![Diagrama de Atividade — Cadastro de Usuário]<img width="1615" height="967" alt="image" src="https://github.com/user-attachments/assets/f9995ac1-d8ec-4e25-b622-65656802d029" />
+![Diagrama de Atividade — Cadastro de Usuário]<img width="1615" height="767" alt="image" src="https://github.com/user-attachments/assets/f9995ac1-d8ec-4e25-b622-65656802d029" />
 
 ---
 
