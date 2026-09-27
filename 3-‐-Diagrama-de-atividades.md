@@ -36,7 +36,7 @@ Banco:         PostgreSQL
 - **FA01 — Dados inválidos:** se os dados não passarem na validação, o sistema exibe mensagem de erro e retorna ao formulário
 - **FA02 — Usuário já cadastrado:** se o banco retornar que o e-mail já está registrado, o sistema exibe mensagem de erro e retorna ao formulário
 
-![Diagrama de Atividade — Cadastro de Usuário]<img width="1615" height="767" alt="image" src="https://github.com/user-attachments/assets/f9995ac1-d8ec-4e25-b622-65656802d029" />
+![Diagrama de Atividade — Cadastro de Usuário]<img width="1615" height="650" alt="image" src="https://github.com/user-attachments/assets/f9995ac1-d8ec-4e25-b622-65656802d029" />
 
 ---
 
@@ -64,7 +64,7 @@ Banco:         Cassandra
 - **FA01 — URL inválida:** se o formato da URL não for válido, o sistema exibe mensagem de erro e retorna ao formulário
 - **FA02 — URL já registrada:** se a URL já existir no banco, o sistema exibe mensagem de erro e retorna ao formulário
 
-![Diagrama de Atividade — Registro de URL](https://github.com/user-attachments/assets/d5c49e60-dcfc-43f5-b601-9021b86b66ab)
+![Diagrama de Atividade — Registro de URL]<img width="1615" height="650" alt="image" src="https://github.com/user-attachments/assets/62fab069-ade6-4fcd-b5eb-8f1fde92468f" />
 
 ---
 
